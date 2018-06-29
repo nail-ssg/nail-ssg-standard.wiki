@@ -61,6 +61,6 @@ builders:
   - noRename:
     - fileMask = index.html
   - rename:
-    - ~\.page~~ # replace '.page' to empty string
+    - ~\.page~~ # remove substring '.page' from filename
     - ~((.*)\.html)~\1/index.html~
 ```
